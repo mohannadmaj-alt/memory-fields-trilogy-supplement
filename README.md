@@ -1,4 +1,5 @@
 # Computational Supplement: Memory-Bearing Scalar Fields & Hybrid Objective State Selection (Papers I–III)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24636296.svg)](https://doi.org/10.5281/zenodo.24636296)
 
 **Author:** Mohannad Al-Junaid  
 **License:** MIT  
