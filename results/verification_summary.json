@@ -1,0 +1,126 @@
+{
+  "author": "Mohannad Al-Junaid",
+  "monte_carlo_trajectories": 2500,
+  "paper_1": {
+    "max_quadrature_error": 5.446476603054862e-11,
+    "s3_t_star": 1.7320508075688767,
+    "s3_coh_min": 0.32465246735834974,
+    "s3_coh_trapped": 0.36787944117144233
+  },
+  "paper_2": {
+    "kappa_crit_3_T0": 0.042893218813452504,
+    "finite_T_retention_01_pct": 95.61299248258663,
+    "thermal_quench_ratio": 0.3055461914062496,
+    "monte_carlo": {
+      "pure_memory": {
+        "kappa_G": 0.0,
+        "born_final": 0.7072728779201087,
+        "max_coh_err": 0.00580796914768994,
+        "collapse_index": 0.6112393540025903,
+        "collapsed_pct": 41.8
+      },
+      "sub_critical": {
+        "kappa_G": 0.01,
+        "born_final": 0.7077255524446077,
+        "max_coh_err": 0.005959979672312654,
+        "collapse_index": 0.6513526200404893,
+        "collapsed_pct": 47.12
+      },
+      "super_critical": {
+        "kappa_G": 0.1,
+        "born_final": 0.7049521469512747,
+        "max_coh_err": 0.005624304581701531,
+        "collapse_index": 0.8530204767056272,
+        "collapsed_pct": 78.16
+      },
+      "strong_tension": {
+        "kappa_G": 0.5,
+        "born_final": 0.695472709116439,
+        "max_coh_err": 0.0029654076321772305,
+        "collapse_index": 0.9969638212384667,
+        "collapsed_pct": 99.56
+      }
+    },
+    "silica_crossover_masses": {
+      "large_d_mass_kg": 7.564692111863768e-16,
+      "large_d_radius_nm": 434.60360273382463,
+      "small_100nm_mass_kg": 3.4291710030391686e-14,
+      "small_100nm_radius_um": 1.5496226330478284,
+      "nuclear_m_a_eff_amu": 21.648440107850806,
+      "nuclear_mass_kg": 7.790577775007465e-09
+    }
+  },
+  "paper_3": {
+    "dual_memory_table": [
+      {
+        "nu": 0.01,
+        "kappa_crit": 1.87264033104665,
+        "enhancement": 43.65819080146389,
+        "tau_peak": 2.237567431996399,
+        "asymptote": 1.8725561849768497
+      },
+      {
+        "nu": 0.05,
+        "kappa_crit": 0.3914961762862701,
+        "enhancement": 9.127227732405245,
+        "tau_peak": 2.2435552085707435,
+        "asymptote": 0.3910747034953684
+      },
+      {
+        "nu": 0.1,
+        "kappa_crit": 0.20673395313628212,
+        "enhancement": 4.819735120262054,
+        "tau_peak": 2.251006381970498,
+        "asymptote": 0.20588951831018323
+      },
+      {
+        "nu": 0.5,
+        "kappa_crit": 0.06194660173205863,
+        "enhancement": 1.4442050152839185,
+        "tau_peak": 2.3071746614699062,
+        "asymptote": 0.057741370162035094
+      },
+      {
+        "nu": 1.0,
+        "kappa_crit": 0.047235021704112,
+        "enhancement": 1.1012235269528847,
+        "tau_peak": 2.360466165394576,
+        "asymptote": 0.039222851643516576
+      },
+      {
+        "nu": 5.0,
+        "kappa_crit": 0.04289346429036968,
+        "enhancement": 1.0000057229772903,
+        "tau_peak": 2.4141972009668717,
+        "asymptote": 0.02440803682870176
+      }
+    ],
+    "gran_sasso_R0_min_m": {
+      "1e+18": 5.5749215040577e-12,
+      "1e+16": 2.5877987940226604e-13,
+      "1e+14": 1.2011498055350554e-14,
+      "1e+12": 5.575243524870896e-16
+    },
+    "golden_sweet_spot": {
+      "alpha_opt": 0.9422642852510676,
+      "N_max_pct": 4.330492701432729
+    },
+    "dual_colored_mc": {
+      "slow_grav_revival": {
+        "born_final": 0.7191682841162206,
+        "max_coh_err": 0.006691210834566225,
+        "collapsed_pct": 50.28
+      },
+      "white_limit_suppressed": {
+        "born_final": 0.7158873889272575,
+        "max_coh_err": 0.008540599974472693,
+        "collapsed_pct": 65.92
+      },
+      "strong_colored_collapse": {
+        "born_final": 0.7096139021532144,
+        "max_coh_err": 0.004675854784019228,
+        "collapsed_pct": 92.0
+      }
+    }
+  }
+}
