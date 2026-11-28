@@ -11,7 +11,7 @@ import sys
 import json
 import argparse
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "src"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "Src"))
 
 from paper1_open_dynamics import run_paper1
 from paper2_hybrid_nmqsd import run_paper2
