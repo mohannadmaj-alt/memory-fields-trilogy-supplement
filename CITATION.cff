@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this computational supplement or reproduce results from the trilogy, please cite it as below."
+title: "Computational Supplement: Memory-Bearing Scalar Fields, Hybrid Non-Markovian State Diffusion, and Colored Stochastic Gravity (Papers I-III)"
+authors:
+  - family-names: "Al-Junaid"
+    given-names: "Mohannad"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: "MIT"
+keywords:
+  - "open quantum systems"
+  - "non-Markovian quantum state diffusion"
+  - "objective collapse models"
+  - "stochastic gravity"
+  - "quantum information backflow"
